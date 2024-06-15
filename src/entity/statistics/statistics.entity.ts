@@ -21,4 +21,7 @@ export class Statistics extends BaseEntity {
 
   @Field()
   members?: number;
+
+  @Field()
+  issuedAt: Date;
 }
