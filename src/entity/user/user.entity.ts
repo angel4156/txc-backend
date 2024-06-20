@@ -13,15 +13,6 @@ export class User extends BaseEntity {
   username: string;
 
   @Field()
-  fullname: string;
-
-  @Field()
-  sponsorName?: string;
-
-  @Field()
-  introducerFullName?: string;
-
-  @Field()
   @IsEmail()
   email: string;
 
@@ -29,23 +20,5 @@ export class User extends BaseEntity {
   password?: string;
 
   @Field()
-  mobile: string;
-
-  @Field()
-  assetId: string;
-
-  @Field()
-  txcPayout: string;
-
-  @Field()
-  txcCold: string;
-
-  @Field()
   isAdmin: boolean = false;
-
-  @Field()
-  address: string;
-
-  @Field(() => [Sale], { nullable: 'itemsAndList' })
-  sales?: Sale[];
 }
